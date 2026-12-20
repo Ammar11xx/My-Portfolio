@@ -16,6 +16,9 @@ pnpm-install.log
 assets-build/
 profile-source.jpg
 
+# Local package manager settings (the default registry is used on CI)
+.npmrc
+
 # Environment and secrets
 .env
 .env.*
