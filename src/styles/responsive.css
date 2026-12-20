@@ -1,0 +1,317 @@
+/* ==========================================================================
+   Responsive — desktop first
+   ========================================================================== */
+
+@media (min-width: 961px) {
+  .nav-links {
+    display: block;
+  }
+
+  .menu-btn,
+  .mobile-menu {
+    display: none;
+  }
+
+  .section-head {
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: end;
+    gap: 32px;
+  }
+
+  .section-note {
+    padding-block-end: 6px;
+    text-align: end;
+  }
+}
+
+@media (max-width: 1100px) {
+  .float-card--stack {
+    inset-inline-start: -18px;
+  }
+
+  .float-card--motto {
+    inset-inline-end: -12px;
+  }
+}
+
+@media (max-width: 960px) {
+  html {
+    scroll-padding-top: 84px;
+  }
+
+  .hero {
+    min-height: auto;
+    padding-block-end: 0;
+  }
+
+  .hero-ghost {
+    inset-block-start: 1%;
+    font-size: clamp(14rem, 62vw, 30rem);
+  }
+
+  .hero-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: clamp(44px, 8vw, 64px);
+    padding-block: clamp(20px, 5vw, 40px) clamp(52px, 8vw, 76px);
+  }
+
+  .hero-copy {
+    max-width: 640px;
+  }
+
+  .hero-visual {
+    order: 2;
+  }
+
+  .portrait-shell {
+    width: min(82%, 390px);
+  }
+
+  .float-card--stack {
+    inset-inline-start: -34px;
+  }
+
+  .float-card--motto {
+    inset-inline-end: -26px;
+  }
+
+  .about-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 36px;
+  }
+
+  .about-aside {
+    position: static;
+  }
+
+  .contact-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .contact-aside {
+    max-width: 620px;
+  }
+
+  .projects-empty {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .projects-empty__art {
+    justify-content: flex-start;
+    padding-block: 20px 10px;
+  }
+
+  .mock-window {
+    width: min(100%, 440px);
+  }
+
+  .empty-ring {
+    inset-inline-start: 40%;
+  }
+
+  .footer-top {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 680px) {
+  :root {
+    --header-h: 68px;
+    --section-y: clamp(68px, 14vw, 96px);
+  }
+
+  .logo-text {
+    font-size: 0.98rem;
+  }
+
+  .nav-actions {
+    gap: 6px;
+  }
+
+  .hero-eyebrow {
+    margin-block-end: 18px;
+    font-size: 0.66rem;
+  }
+
+  .hero-title {
+    font-size: clamp(3.2rem, 17vw, 5rem);
+  }
+
+  .hero-title__line--last {
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  .hero-title__meta {
+    padding-block-end: 0.42em;
+  }
+
+  .hero-actions {
+    gap: 10px;
+  }
+
+  .hero-actions .btn {
+    flex: 1 1 auto;
+  }
+
+  .hero-github {
+    height: 44px;
+    padding-inline: 6px;
+  }
+
+  .hero-meta {
+    margin-block-end: 28px;
+  }
+
+  .portrait-shell {
+    width: min(86%, 330px);
+  }
+
+  .float-card--stack {
+    inset-inline-start: -14px;
+    inset-block-end: 72px;
+    padding: 10px 13px;
+  }
+
+  .float-card__value {
+    font-size: 0.78rem;
+  }
+
+  .float-card--motto {
+    inset-inline-end: -8px;
+    inset-block-start: 40px;
+    padding: 8px 12px;
+    font-size: 0.74rem;
+  }
+
+  .portrait-caption {
+    inset-inline: 18px;
+    inset-block-end: 18px;
+  }
+
+  .principles,
+  .skill-grid,
+  .project-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .about-lead {
+    font-size: 1.32rem;
+  }
+
+  .about-paragraphs p {
+    font-size: 0.98rem;
+    line-height: 1.75;
+  }
+
+  .principle {
+    padding: 18px;
+  }
+
+  .projects-empty {
+    padding: 24px 20px 28px;
+  }
+
+  .projects-empty__art {
+    padding-inline: 6px 10px;
+  }
+
+  .mock-window {
+    transform: rotate(1deg);
+  }
+
+  .mock-window__body {
+    font-size: 0.7rem;
+    padding: 16px 14px;
+  }
+
+  .empty-badge {
+    inset-inline-end: 0;
+  }
+
+  .form-row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .contact-card {
+    padding: 14px;
+    gap: 12px;
+  }
+
+  .contact-card__value {
+    font-size: 0.9rem;
+  }
+
+  .contact-form-card {
+    padding: 22px 18px;
+  }
+
+  .footer-top {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .footer-wordmark {
+    font-size: clamp(8rem, 44vw, 15rem);
+  }
+}
+
+@media (max-width: 400px) {
+  .nav-actions .icon-btn {
+    width: 36px;
+    height: 36px;
+  }
+
+  .lang-switch__option {
+    min-width: 30px;
+    padding-inline: 8px;
+  }
+
+  .hero-title {
+    font-size: clamp(2.85rem, 16.5vw, 4rem);
+  }
+
+  .btn {
+    min-height: 48px;
+    padding-inline: 18px;
+    font-size: 0.9rem;
+  }
+
+  .contact-card__copy {
+    width: 36px;
+    height: 36px;
+  }
+}
+
+/* Short, landscape viewports: keep the hero readable. */
+@media (max-height: 700px) and (min-width: 961px) {
+  .hero {
+    min-height: auto;
+    padding-block-start: calc(var(--header-h, 76px) + 44px);
+  }
+
+  .portrait-shell {
+    width: min(100%, 360px);
+  }
+
+  .scroll-cue {
+    display: none;
+  }
+}
+
+/* On very small heights, avoid hiding content behind the fixed header. */
+@media (max-width: 960px) and (max-height: 620px) {
+  .mobile-link {
+    padding-block: 10px;
+    font-size: 1.6rem;
+  }
+}

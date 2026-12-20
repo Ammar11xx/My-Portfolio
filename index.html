@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
+
+    <title>Ammar JR — MERN Stack Developer</title>
+    <meta
+      name="description"
+      content="Ammar JR is a MERN Stack Developer building modern, responsive, and practical web applications with React, Node.js, Express, and MongoDB."
+    />
+    <meta name="author" content="Ammar JR" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#0a0b0d" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#f5f2ea" media="(prefers-color-scheme: light)" />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="canonical" href="__SITE_URL__/" />
+
+    <meta property="og:type" content="profile" />
+    <meta property="og:site_name" content="Ammar JR" />
+    <meta property="og:title" content="Ammar JR — MERN Stack Developer" />
+    <meta
+      property="og:description"
+      content="Building modern, responsive, and practical web applications with React, Node.js, Express, and MongoDB."
+    />
+    <meta property="og:url" content="__SITE_URL__/" />
+    <meta property="og:image" content="__SITE_URL__/og-cover.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Ammar JR — MERN Stack Developer" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="ar_AR" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Ammar JR — MERN Stack Developer" />
+    <meta
+      name="twitter:description"
+      content="Building modern, responsive, and practical web applications with React, Node.js, Express, and MongoDB."
+    />
+    <meta name="twitter:image" content="__SITE_URL__/og-cover.jpg" />
+
+    <link
+      rel="preload"
+      as="image"
+      href="/images/ammar-jr-640.webp"
+      imagesrcset="/images/ammar-jr-480.webp 480w, /images/ammar-jr-640.webp 640w"
+      imagesizes="(max-width: 900px) 78vw, 430px"
+      fetchpriority="high"
+    />
+
+    <script>
+      ;(() => {
+        const root = document.documentElement
+        try {
+          const storedTheme = localStorage.getItem('ajr-theme')
+          const theme =
+            storedTheme === 'light' || storedTheme === 'dark'
+              ? storedTheme
+              : window.matchMedia('(prefers-color-scheme: light)').matches
+                ? 'light'
+                : 'dark'
+          root.dataset.theme = theme
+
+          const storedLang = localStorage.getItem('ajr-lang')
+          const lang =
+            storedLang === 'ar' || storedLang === 'en'
+              ? storedLang
+              : (navigator.language || '').toLowerCase().startsWith('ar')
+                ? 'ar'
+                : 'en'
+          root.lang = lang
+          root.dir = lang === 'ar' ? 'rtl' : 'ltr'
+        } catch {
+          root.dataset.theme = 'dark'
+          root.lang = 'en'
+          root.dir = 'ltr'
+        }
+      })()
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Ammar JR",
+        "jobTitle": "MERN Stack Developer",
+        "description": "MERN Stack Developer building modern, responsive, and practical web applications.",
+        "url": "__SITE_URL__",
+        "email": "mailto:Ajr10xx@gmail.com",
+        "sameAs": ["https://github.com/Ammar11xx"],
+        "knowsAbout": [
+          "React",
+          "TypeScript",
+          "JavaScript",
+          "Node.js",
+          "Express.js",
+          "MongoDB",
+          "REST APIs"
+        ]
+      }
+    </script>
+
+    <style>
+      html {
+        background: #0a0b0d;
+      }
+      html[data-theme='light'] {
+        background: #f5f2ea;
+      }
+      #root:empty {
+        min-height: 100svh;
+        display: grid;
+        place-items: center;
+      }
+      .boot {
+        display: grid;
+        place-items: center;
+        gap: 14px;
+        font-family: ui-sans-serif, system-ui, sans-serif;
+        color: #9aa0a8;
+        font-size: 12px;
+        letter-spacing: 0.22em;
+        text-transform: uppercase;
+      }
+      .boot__mark {
+        width: 44px;
+        height: 44px;
+        display: grid;
+        place-items: center;
+        border-radius: 12px;
+        background: #d3f36a;
+        color: #0a0b0d;
+        font-weight: 800;
+        font-size: 17px;
+        letter-spacing: -0.08em;
+        clip-path: polygon(0 0, 100% 0, 100% 74%, 74% 100%, 0 100%);
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root">
+      <div class="boot">
+        <span class="boot__mark" aria-hidden="true">JR</span>
+        <span>Ammar JR</span>
+      </div>
+    </div>
+    <noscript>
+      <div style="padding: 32px; text-align: center; font-family: sans-serif; color: #f3f1ea">
+        This portfolio needs JavaScript enabled.<br />
+        يرجى تفعيل JavaScript لعرض هذا الموقع.
+      </div>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

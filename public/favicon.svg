@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Ammar JR">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e3ff8c"/>
+      <stop offset="1" stop-color="#c3e84e"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#0a0b0d"/>
+  <path d="M8 4h48a4 4 0 0 1 4 4v35.5L44.5 60H8a4 4 0 0 1-4-4V8a4 4 0 0 1 4-4Z" fill="url(#g)"/>
+  <text x="32" y="41" text-anchor="middle" font-family="'Arial Black', 'Segoe UI', Arial, sans-serif" font-size="30" font-weight="900" letter-spacing="-2.5" fill="#0a0b0d">JR</text>
+  <circle cx="49" cy="50" r="4.5" fill="#0a0b0d"/>
+</svg>
